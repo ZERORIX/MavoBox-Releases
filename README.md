@@ -58,7 +58,7 @@ npm test
 将构建完成的文件上传至本仓库的 GitHub Releases，例如：
 
 ```powershell
-gh release create vX.Y.Z "MavoBox_X.Y.Z_x64-setup.exe" "MavoBox_X.Y.Z_x64-setup.exe.sig" latest.json SHA256SUMS.txt "MavoBox_X.Y.Z_aarch64.dmg" --title "MavoBox vX.Y.Z" --notes-file release-notes.md -R CaptainTian888/MavoBox-Releases
+gh release create vX.Y.Z "MavoBox_X.Y.Z_x64-setup.exe" "MavoBox_X.Y.Z_x64-setup.exe.sig" latest.json SHA256SUMS.txt "MavoBox_X.Y.Z_aarch64.dmg" --title "MavoBox vX.Y.Z" --notes-file release-notes.md -R ZERORIX/MavoBox-Releases
 ```
 
 版本号和路径替换为实际产物；`release-notes.md` 由发布者准备。Windows 上传 setup `.exe` 及其 `.sig`，同时上传更新清单 `latest.json` 和校验文件 `SHA256SUMS.txt`；macOS 上传 `.dmg`。不要上传签名私钥或凭据。官网优先选名称包含 setup 的 `.exe`；没有对应安装包的平台不可领取。
